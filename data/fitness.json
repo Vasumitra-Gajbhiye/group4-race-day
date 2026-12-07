@@ -1,0 +1,673 @@
+{
+ "group": {
+  "n": 10,
+  "compBaseMean": -0.0,
+  "compEndMean": 0.308,
+  "compBaseSd": 0.635,
+  "compEndSd": 0.863,
+  "meanGain": 0.308,
+  "medianGain": 0.306,
+  "improvedCount": 9,
+  "meanGainClean": 0.278,
+  "improvedClean": 8,
+  "corrBaseGain": 0.19,
+  "topBibs": [
+   "03",
+   "04",
+   "07"
+  ],
+  "bottomBibs": [
+   "10",
+   "06",
+   "02"
+  ],
+  "topMeanGain": 0.331,
+  "bottomMeanGain": 0.257,
+  "sheetAvgRange": [
+   -26.73,
+   469.57
+  ],
+  "biggestGainer": "07",
+  "endSdWithoutBiggest": 0.53,
+  "baseSdWithoutBiggest": 0.55
+ },
+ "tests": [
+  {
+   "key": "mbt",
+   "label": "Medicine ball throw",
+   "unit": "cm",
+   "baseMean": 580.0,
+   "endMean": 596.5,
+   "baseSd": 185.64,
+   "endSd": 229.22,
+   "meanDiff": 16.5,
+   "medianDiff": 14.0,
+   "improved": 5,
+   "declined": 5,
+   "cleanMedianDiff": 14.0,
+   "cleanImproved": 5,
+   "cleanN": 10,
+   "groupPct": 2.8
+  },
+  {
+   "key": "sr",
+   "label": "Sit & reach",
+   "unit": "cm",
+   "baseMean": 9.06,
+   "endMean": 7.23,
+   "baseSd": 8.36,
+   "endSd": 8.19,
+   "meanDiff": -1.83,
+   "medianDiff": 0.41,
+   "improved": 5,
+   "declined": 5,
+   "cleanMedianDiff": 1.28,
+   "cleanImproved": 5,
+   "cleanN": 9,
+   "groupPct": -20.2
+  },
+  {
+   "key": "sbj",
+   "label": "Broad jump",
+   "unit": "cm",
+   "baseMean": 164.57,
+   "endMean": 180.68,
+   "baseSd": 36.42,
+   "endSd": 39.58,
+   "meanDiff": 16.11,
+   "medianDiff": 12.81,
+   "improved": 7,
+   "declined": 3,
+   "cleanMedianDiff": 12.81,
+   "cleanImproved": 7,
+   "cleanN": 10,
+   "groupPct": 9.8
+  },
+  {
+   "key": "pu",
+   "label": "Push-ups",
+   "unit": "reps",
+   "baseMean": 12.5,
+   "endMean": 17.9,
+   "baseSd": 11.96,
+   "endSd": 14.59,
+   "meanDiff": 5.4,
+   "medianDiff": 1.5,
+   "improved": 5,
+   "declined": 4,
+   "cleanMedianDiff": 1.0,
+   "cleanImproved": 4,
+   "cleanN": 8,
+   "groupPct": 43.2
+  },
+  {
+   "key": "beep",
+   "label": "Beep test",
+   "unit": "shuttles",
+   "baseMean": 27.7,
+   "endMean": 40.1,
+   "baseSd": 15.95,
+   "endSd": 17.44,
+   "meanDiff": 12.4,
+   "medianDiff": 6.0,
+   "improved": 8,
+   "declined": 2,
+   "cleanMedianDiff": 4.0,
+   "cleanImproved": 7,
+   "cleanN": 9,
+   "groupPct": 44.8
+  }
+ ],
+ "athletes": [
+  {
+   "bib": "01",
+   "tests": {
+    "mbt": {
+     "base": 450.0,
+     "end": 445.0,
+     "diff": -5.0,
+     "pct": -1.11,
+     "zBase": -0.7,
+     "zEnd": -0.727,
+     "flag": null
+    },
+    "sr": {
+     "base": 5.87,
+     "end": 7.41,
+     "diff": 1.54,
+     "pct": 26.24,
+     "zBase": -0.381,
+     "zEnd": -0.197,
+     "flag": null
+    },
+    "sbj": {
+     "base": 169.41,
+     "end": 164.5,
+     "diff": -4.91,
+     "pct": -2.9,
+     "zBase": 0.133,
+     "zEnd": -0.002,
+     "flag": null
+    },
+    "pu": {
+     "base": 4.0,
+     "end": 19.0,
+     "diff": 15.0,
+     "pct": 375.0,
+     "zBase": -0.711,
+     "zEnd": 0.544,
+     "flag": null
+    },
+    "beep": {
+     "base": 31.0,
+     "end": 34.0,
+     "diff": 3.0,
+     "pct": 9.68,
+     "zBase": 0.207,
+     "zEnd": 0.395,
+     "flag": null
+    }
+   },
+   "sheetAvgPct": 81.38,
+   "zBase": -0.291,
+   "zEnd": 0.002,
+   "zGain": 0.293,
+   "zGainClean": 0.293
+  },
+  {
+   "bib": "02",
+   "tests": {
+    "mbt": {
+     "base": 640.0,
+     "end": 760.0,
+     "diff": 120.0,
+     "pct": 18.75,
+     "zBase": 0.323,
+     "zEnd": 0.97,
+     "flag": null
+    },
+    "sr": {
+     "base": 0.0,
+     "end": -0.46,
+     "diff": -0.46,
+     "pct": -46.0,
+     "zBase": -1.083,
+     "zEnd": -1.138,
+     "flag": null
+    },
+    "sbj": {
+     "base": 166.71,
+     "end": 152.52,
+     "diff": -14.19,
+     "pct": -8.51,
+     "zBase": 0.059,
+     "zEnd": -0.331,
+     "flag": null
+    },
+    "pu": {
+     "base": 1.0,
+     "end": 9.0,
+     "diff": 8.0,
+     "pct": 800.0,
+     "zBase": -0.962,
+     "zEnd": -0.293,
+     "flag": null
+    },
+    "beep": {
+     "base": 16.0,
+     "end": 20.0,
+     "diff": 4.0,
+     "pct": 25.0,
+     "zBase": -0.733,
+     "zEnd": -0.483,
+     "flag": null
+    }
+   },
+   "sheetAvgPct": 157.85,
+   "zBase": -0.479,
+   "zEnd": -0.255,
+   "zGain": 0.224,
+   "zGainClean": 0.224
+  },
+  {
+   "bib": "03",
+   "tests": {
+    "mbt": {
+     "base": 804.0,
+     "end": 887.0,
+     "diff": 83.0,
+     "pct": 10.32,
+     "zBase": 1.207,
+     "zEnd": 1.654,
+     "flag": null
+    },
+    "sr": {
+     "base": 4.28,
+     "end": 5.56,
+     "diff": 1.28,
+     "pct": 29.91,
+     "zBase": -0.571,
+     "zEnd": -0.418,
+     "flag": null
+    },
+    "sbj": {
+     "base": 199.49,
+     "end": 219.26,
+     "diff": 19.77,
+     "pct": 9.91,
+     "zBase": 0.959,
+     "zEnd": 1.502,
+     "flag": null
+    },
+    "pu": {
+     "base": 13.0,
+     "end": 16.0,
+     "diff": 3.0,
+     "pct": 23.08,
+     "zBase": 0.042,
+     "zEnd": 0.293,
+     "flag": null
+    },
+    "beep": {
+     "base": 45.0,
+     "end": 58.0,
+     "diff": 13.0,
+     "pct": 28.89,
+     "zBase": 1.085,
+     "zEnd": 1.899,
+     "flag": null
+    }
+   },
+   "sheetAvgPct": 20.42,
+   "zBase": 0.544,
+   "zEnd": 0.986,
+   "zGain": 0.442,
+   "zGainClean": 0.442
+  },
+  {
+   "bib": "04",
+   "tests": {
+    "mbt": {
+     "base": 552.0,
+     "end": 524.0,
+     "diff": -28.0,
+     "pct": -5.07,
+     "zBase": -0.151,
+     "zEnd": -0.302,
+     "flag": null
+    },
+    "sr": {
+     "base": 22.7,
+     "end": 2.99,
+     "diff": -19.71,
+     "pct": -86.83,
+     "zBase": 1.631,
+     "zEnd": -0.726,
+     "flag": "A 19.7 cm drop in flexibility in a few weeks is unlikely"
+    },
+    "sbj": {
+     "base": 157.37,
+     "end": 154.31,
+     "diff": -3.06,
+     "pct": -1.94,
+     "zBase": -0.198,
+     "zEnd": -0.282,
+     "flag": null
+    },
+    "pu": {
+     "base": 30.0,
+     "end": 19.0,
+     "diff": -11.0,
+     "pct": -36.67,
+     "zBase": 1.464,
+     "zEnd": 0.544,
+     "flag": null
+    },
+    "beep": {
+     "base": 32.0,
+     "end": 31.0,
+     "diff": -1.0,
+     "pct": -3.13,
+     "zBase": 0.27,
+     "zEnd": 0.207,
+     "flag": null
+    }
+   },
+   "sheetAvgPct": -26.73,
+   "zBase": 0.603,
+   "zEnd": -0.112,
+   "zGain": -0.715,
+   "zGainClean": -0.304
+  },
+  {
+   "bib": "05",
+   "tests": {
+    "mbt": {
+     "base": 679.0,
+     "end": 712.0,
+     "diff": 33.0,
+     "pct": 4.86,
+     "zBase": 0.533,
+     "zEnd": 0.711,
+     "flag": null
+    },
+    "sr": {
+     "base": 4.92,
+     "end": 9.22,
+     "diff": 4.3,
+     "pct": 87.4,
+     "zBase": -0.495,
+     "zEnd": 0.019,
+     "flag": null
+    },
+    "sbj": {
+     "base": 152.71,
+     "end": 179.88,
+     "diff": 27.17,
+     "pct": 17.79,
+     "zBase": -0.326,
+     "zEnd": 0.42,
+     "flag": null
+    },
+    "pu": {
+     "base": 27.0,
+     "end": 26.0,
+     "diff": -1.0,
+     "pct": -3.7,
+     "zBase": 1.213,
+     "zEnd": 1.129,
+     "flag": null
+    },
+    "beep": {
+     "base": 38.0,
+     "end": 35.0,
+     "diff": -3.0,
+     "pct": -7.89,
+     "zBase": 0.646,
+     "zEnd": 0.458,
+     "flag": null
+    }
+   },
+   "sheetAvgPct": 19.69,
+   "zBase": 0.314,
+   "zEnd": 0.548,
+   "zGain": 0.234,
+   "zGainClean": 0.233
+  },
+  {
+   "bib": "06",
+   "tests": {
+    "mbt": {
+     "base": 290.0,
+     "end": 260.0,
+     "diff": -30.0,
+     "pct": -10.34,
+     "zBase": -1.562,
+     "zEnd": -1.724,
+     "flag": null
+    },
+    "sr": {
+     "base": 1.04,
+     "end": -1.46,
+     "diff": -2.5,
+     "pct": -240.38,
+     "zBase": -0.959,
+     "zEnd": -1.258,
+     "flag": null
+    },
+    "sbj": {
+     "base": 106.55,
+     "end": 113.89,
+     "diff": 7.34,
+     "pct": 6.89,
+     "zBase": -1.593,
+     "zEnd": -1.392,
+     "flag": null
+    },
+    "pu": {
+     "base": 27.0,
+     "end": 5.0,
+     "diff": -22.0,
+     "pct": -81.48,
+     "zBase": 1.213,
+     "zEnd": -0.627,
+     "flag": null
+    },
+    "beep": {
+     "base": 12.0,
+     "end": 59.0,
+     "diff": 47.0,
+     "pct": 391.67,
+     "zBase": -0.984,
+     "zEnd": 1.962,
+     "flag": null
+    }
+   },
+   "sheetAvgPct": 13.27,
+   "zBase": -0.777,
+   "zEnd": -0.608,
+   "zGain": 0.169,
+   "zGainClean": 0.169
+  },
+  {
+   "bib": "07",
+   "tests": {
+    "mbt": {
+     "base": 883.0,
+     "end": 957.0,
+     "diff": 74.0,
+     "pct": 8.38,
+     "zBase": 1.632,
+     "zEnd": 2.031,
+     "flag": null
+    },
+    "sr": {
+     "base": 18.75,
+     "end": 20.51,
+     "diff": 1.76,
+     "pct": 9.39,
+     "zBase": 1.159,
+     "zEnd": 1.369,
+     "flag": null
+    },
+    "sbj": {
+     "base": 232.78,
+     "end": 258.24,
+     "diff": 25.46,
+     "pct": 10.94,
+     "zBase": 1.873,
+     "zEnd": 2.572,
+     "flag": null
+    },
+    "pu": {
+     "base": 7.0,
+     "end": 52.0,
+     "diff": 45.0,
+     "pct": 642.86,
+     "zBase": -0.46,
+     "zEnd": 3.304,
+     "flag": null
+    },
+    "beep": {
+     "base": 44.0,
+     "end": 64.0,
+     "diff": 20.0,
+     "pct": 45.45,
+     "zBase": 1.022,
+     "zEnd": 2.276,
+     "flag": null
+    }
+   },
+   "sheetAvgPct": 143.4,
+   "zBase": 1.045,
+   "zEnd": 2.31,
+   "zGain": 1.265,
+   "zGainClean": 1.265
+  },
+  {
+   "bib": "08",
+   "tests": {
+    "mbt": {
+     "base": 548.0,
+     "end": 584.0,
+     "diff": 36.0,
+     "pct": 6.57,
+     "zBase": -0.172,
+     "zEnd": 0.022,
+     "flag": null
+    },
+    "sr": {
+     "base": 4.12,
+     "end": 0.92,
+     "diff": -3.2,
+     "pct": -77.67,
+     "zBase": -0.59,
+     "zEnd": -0.973,
+     "flag": null
+    },
+    "sbj": {
+     "base": 178.81,
+     "end": 180.94,
+     "diff": 2.13,
+     "pct": 1.19,
+     "zBase": 0.391,
+     "zEnd": 0.449,
+     "flag": null
+    },
+    "pu": {
+     "base": 0.0,
+     "end": 24.0,
+     "diff": 24.0,
+     "pct": 2400.0,
+     "zBase": -1.046,
+     "zEnd": 0.962,
+     "flag": "Baseline of 0 looks like a missing entry"
+    },
+    "beep": {
+     "base": 45.0,
+     "end": 53.0,
+     "diff": 8.0,
+     "pct": 17.78,
+     "zBase": 1.085,
+     "zEnd": 1.586,
+     "flag": null
+    }
+   },
+   "sheetAvgPct": 469.57,
+   "zBase": -0.067,
+   "zEnd": 0.409,
+   "zGain": 0.476,
+   "zGainClean": 0.093
+  },
+  {
+   "bib": "09",
+   "tests": {
+    "mbt": {
+     "base": 601.0,
+     "end": 499.0,
+     "diff": -102.0,
+     "pct": -16.97,
+     "zBase": 0.113,
+     "zEnd": -0.436,
+     "flag": null
+    },
+    "sr": {
+     "base": 20.39,
+     "end": 22.22,
+     "diff": 1.83,
+     "pct": 8.97,
+     "zBase": 1.355,
+     "zEnd": 1.574,
+     "flag": null
+    },
+    "sbj": {
+     "base": 165.0,
+     "end": 183.29,
+     "diff": 18.29,
+     "pct": 11.08,
+     "zBase": 0.012,
+     "zEnd": 0.514,
+     "flag": null
+    },
+    "pu": {
+     "base": 16.0,
+     "end": 9.0,
+     "diff": -7.0,
+     "pct": -43.75,
+     "zBase": 0.293,
+     "zEnd": -0.293,
+     "flag": null
+    },
+    "beep": {
+     "base": 2.0,
+     "end": 34.0,
+     "diff": 32.0,
+     "pct": 1600.0,
+     "zBase": -1.611,
+     "zEnd": 0.395,
+     "flag": "Baseline of 2 shuttles is implausible for a beep test"
+    }
+   },
+   "sheetAvgPct": 311.87,
+   "zBase": 0.032,
+   "zEnd": 0.351,
+   "zGain": 0.319,
+   "zGainClean": -0.103
+  },
+  {
+   "bib": "10",
+   "tests": {
+    "mbt": {
+     "base": 353.0,
+     "end": 337.0,
+     "diff": -16.0,
+     "pct": -4.53,
+     "zBase": -1.223,
+     "zEnd": -1.309,
+     "flag": null
+    },
+    "sr": {
+     "base": 8.51,
+     "end": 5.38,
+     "diff": -3.13,
+     "pct": -36.78,
+     "zBase": -0.066,
+     "zEnd": -0.44,
+     "flag": null
+    },
+    "sbj": {
+     "base": 116.87,
+     "end": 200.0,
+     "diff": 83.13,
+     "pct": 71.13,
+     "zBase": -1.31,
+     "zEnd": 0.973,
+     "flag": null
+    },
+    "pu": {
+     "base": 0.0,
+     "end": 0.0,
+     "diff": 0.0,
+     "pct": 0.0,
+     "zBase": -1.046,
+     "zEnd": -1.046,
+     "flag": "0 at both points, likely not recorded"
+    },
+    "beep": {
+     "base": 12.0,
+     "end": 13.0,
+     "diff": 1.0,
+     "pct": 8.33,
+     "zBase": -0.984,
+     "zEnd": -0.922,
+     "flag": null
+    }
+   },
+   "sheetAvgPct": 7.63,
+   "zBase": -0.926,
+   "zEnd": -0.549,
+   "zGain": 0.377,
+   "zGainClean": 0.471
+  }
+ ]
+}
