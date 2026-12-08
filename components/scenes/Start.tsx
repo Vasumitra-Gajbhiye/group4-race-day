@@ -61,10 +61,10 @@ export default function Start() {
           initial={{ opacity: 0, scale: 1.25, filter: "blur(18px)" }}
           animate={go ? { opacity: 1, scale: 1, filter: "blur(0px)" } : {}}
           transition={{ type: "spring", stiffness: 160, damping: 16 }}
-          style={{ fontSize: 210, transformOrigin: "left bottom", marginTop: 18 }}
+          style={{ fontSize: 180, transformOrigin: "left bottom", marginTop: 18 }}
         >
-          Race<br />
-          <span className="volt">Day.</span>
+          Group 4<br />
+          <span className="volt">Results.</span>
         </motion.h1>
         <motion.p
           className="lede"

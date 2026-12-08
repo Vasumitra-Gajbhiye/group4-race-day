@@ -1,4 +1,4 @@
-# Group 04 · Race Day
+# Group 4 Results
 
 A step-through presentation site for our Group 4 endline fitness assessment: baseline → endline, what moved, how the spread changed, and what we'd train next.
 

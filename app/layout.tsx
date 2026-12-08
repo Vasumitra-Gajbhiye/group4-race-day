@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Group 04 · Race Day — Baseline → Endline",
+  title: "Group 4 Results — Baseline → Endline",
   description: "Group 4 fitness assessment: what moved, what didn't, and what we'd train next.",
 };
 
