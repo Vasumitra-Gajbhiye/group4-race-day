@@ -41,6 +41,7 @@ function useStageScale() {
 
 export default function Deck() {
   const [i, setI] = useState(0);
+  const [black, setBlack] = useState(false);
   const [dir, setDir] = useState(1);
   const [secs, setSecs] = useState(0);
   const [running, setRunning] = useState(false);
@@ -56,6 +57,15 @@ export default function Deck() {
     setRunning(true);
   }, []);
 
+  // resume the current stage after an accidental reload
+  useEffect(() => {
+    const n = parseInt(window.location.hash.replace("#", ""), 10);
+    if (n >= 1 && n <= SCENES.length) setI(n - 1);
+  }, []);
+  useEffect(() => {
+    window.history.replaceState(null, "", `#${i + 1}`);
+  }, [i]);
+
   useEffect(() => {
     if (!running) return;
     const t = setInterval(() => setSecs((s) => s + 1), 1000);
@@ -65,6 +75,15 @@ export default function Deck() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
+      // clicker "start show" sends F5 / Shift+F5: go fullscreen instead of reloading
+      if (e.key === "F5") {
+        e.preventDefault();
+        if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+        return;
+      }
+      // clicker "blank screen" sends B or "."
+      if (e.key === "b" || e.key === "B" || e.key === ".") { setBlack((v) => !v); return; }
+      if (black) { setBlack(false); return; }
       if (["ArrowRight", "PageDown", " ", "Enter"].includes(e.key)) { e.preventDefault(); go(i + 1); }
       else if (["ArrowLeft", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); go(i - 1); }
       else if (e.key === "Home") go(0);
@@ -76,7 +95,7 @@ export default function Deck() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [i, go]);
+  }, [i, go, black]);
 
   const { C } = SCENES[i];
   const mm = String(Math.floor(secs / 60)).padStart(2, "0");
@@ -143,6 +162,7 @@ export default function Deck() {
           </div>
         </div>
         <div className="grain" />
+        {black && <div onClick={() => setBlack(false)} style={{ position: "absolute", inset: 0, zIndex: 100, background: "#000" }} />}
       </div>
     </div>
   );
