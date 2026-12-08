@@ -83,7 +83,7 @@ export default function Splits() {
                       className={res.flag ? "hatch" : ""}
                       style={{ position: "absolute", top: 22, height: 6, borderRadius: 3, background: res.flag ? undefined : c, backgroundColor: res.flag ? "rgba(255,61,139,.5)" : undefined, opacity: 0.8 }}
                     />
-                    <div title={`baseline ${res.base}`} style={{ position: "absolute", left: x0 - 8, top: 17, width: 16, height: 16, borderRadius: "50%", background: "var(--bg)", border: "2px solid var(--paper)" }} />
+                    <div title={`baseline ${res.base}`} style={{ position: "absolute", left: x0 - 8, top: 17, width: 16, height: 16, borderRadius: "50%", background: "var(--bg)", border: "2px solid var(--ink-3)" }} />
                     <motion.div
                       initial={{ left: x0 - 10 }}
                       animate={{ left: x1 - 10 }}

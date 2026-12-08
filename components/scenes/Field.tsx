@@ -69,7 +69,7 @@ export default function Field() {
                 </div>
               </div>
               {/* back */}
-              <div style={{ ...face, background: "#13203a", border: "1px solid var(--line-2)", transform: "rotateY(180deg)" }}>
+              <div style={{ ...face, background: "var(--bg-2)", border: "1px solid var(--line-2)", transform: "rotateY(180deg)" }}>
                 <div style={{ fontFamily: "var(--display)", fontSize: 30 }}>#{a.bib} <span className="muted" style={{ fontSize: 16 }}>raw results</span></div>
                 <div className="mono" style={{ fontSize: 12.5, marginTop: 10, display: "grid", gap: 7 }}>
                   {TEST_ORDER.map((t) => {
@@ -95,4 +95,4 @@ export default function Field() {
   );
 }
 
-const face: React.CSSProperties = { position: "absolute", inset: 0, borderRadius: 16, padding: 14, backfaceVisibility: "hidden", WebkitBackfaceVisibility: "hidden", color: "var(--ink)", boxShadow: "0 18px 40px rgba(0,0,0,.35)" };
+const face: React.CSSProperties = { position: "absolute", inset: 0, borderRadius: 16, padding: 14, backfaceVisibility: "hidden", WebkitBackfaceVisibility: "hidden", color: "var(--ink)", boxShadow: "0 12px 30px rgba(11,18,32,.14)", border: "1px solid rgba(11,18,32,.08)" };

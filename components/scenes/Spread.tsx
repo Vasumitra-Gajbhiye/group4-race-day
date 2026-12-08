@@ -13,7 +13,7 @@ export default function Spread() {
   const star = group.biggestGainer;
   const pool = athletes.filter((a) => !(drop && a.bib === star));
   const rows = [
-    { key: "zBase" as const, label: "BASELINE", c: "var(--paper)" },
+    { key: "zBase" as const, label: "BASELINE", c: "#9aa3b2" },
     { key: "zEnd" as const, label: "ENDLINE", c: "var(--volt)" },
   ];
   const stats = rows.map((r) => ({ m: mean(pool.map((a) => a[r.key])), s: sd(pool.map((a) => a[r.key])) }));
@@ -40,7 +40,7 @@ export default function Spread() {
                 <motion.div
                   animate={{ left: X(stats[ri].m - stats[ri].s), width: X(stats[ri].m + stats[ri].s) - X(stats[ri].m - stats[ri].s) }}
                   transition={{ type: "spring", stiffness: 90, damping: 16 }}
-                  style={{ position: "absolute", top: 10, bottom: 10, borderRadius: 10, background: ri ? "rgba(61,224,255,.12)" : "rgba(242,240,232,.08)", borderLeft: `2px solid ${r.c}`, borderRight: `2px solid ${r.c}` }}
+                  style={{ position: "absolute", top: 10, bottom: 10, borderRadius: 10, background: ri ? "rgba(61,224,255,.12)" : "rgba(11,18,32,.05)", borderLeft: `2px solid ${r.c}`, borderRight: `2px solid ${r.c}` }}
                 />
                 <motion.div animate={{ left: X(stats[ri].m) }} style={{ position: "absolute", top: 0, bottom: 0, width: 2, background: r.c, opacity: 0.7 }} />
                 {athletes.map((a, k) => {

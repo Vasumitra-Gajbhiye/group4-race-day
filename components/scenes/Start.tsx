@@ -110,7 +110,7 @@ export default function Start() {
 
 function Bib() {
   return (
-    <div style={{ width: 520, background: "var(--paper)", color: "#111", borderRadius: 22, padding: "22px 28px 26px", boxShadow: "0 40px 80px rgba(0,0,0,.55)", position: "relative" }}>
+    <div style={{ width: 520, background: "var(--paper)", color: "#111", borderRadius: 22, padding: "22px 28px 26px", boxShadow: "0 30px 60px rgba(11,18,32,.18)", border: "1px solid rgba(11,18,32,.08)", position: "relative" }}>
       {[[16, 16], [488, 16], [16, 330], [488, 330]].map(([x, y], k) => (
         <div key={k} style={{ position: "absolute", left: x, top: y, width: 16, height: 16, borderRadius: "50%", border: "3px solid #9a9a92", background: "#dcdad2" }} />
       ))}

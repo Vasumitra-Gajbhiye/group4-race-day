@@ -8,9 +8,9 @@ function Lane({ mode }: { mode: "together" | "runaway" }) {
   const end = BASE.map((x, k) => (mode === "together" ? x + 0.12 : k >= 8 ? x + 0.17 : x + 0.015));
   const good = mode === "together";
   return (
-    <div style={{ position: "relative", height: 120, borderRadius: 14, background: "linear-gradient(180deg, var(--clay), #082849)", overflow: "hidden" }}>
+    <div style={{ position: "relative", height: 120, borderRadius: 14, background: "linear-gradient(180deg, var(--clay), #e3f1fb)", overflow: "hidden" }}>
       {[1, 2, 3].map((l) => (
-        <div key={l} style={{ position: "absolute", left: 0, right: 0, top: l * 30, height: 2, background: "rgba(255,255,255,.35)" }} />
+        <div key={l} style={{ position: "absolute", left: 0, right: 0, top: l * 30, height: 2, background: "rgba(255,255,255,.9)" }} />
       ))}
       {BASE.map((x, k) => (
         <motion.div
@@ -30,7 +30,7 @@ function Lane({ mode }: { mode: "together" | "runaway" }) {
           }}
         />
       ))}
-      <div className="mono" style={{ position: "absolute", right: 14, bottom: 8, fontSize: 12, color: "rgba(255,255,255,.7)", letterSpacing: ".1em" }}>
+      <div className="mono" style={{ position: "absolute", right: 14, bottom: 8, fontSize: 12, color: "rgba(11,18,32,.6)", letterSpacing: ".1em" }}>
         {good ? "WHOLE PACK SHIFTS" : "TOP 20% RUN AWAY"}
       </div>
     </div>

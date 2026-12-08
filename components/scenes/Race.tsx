@@ -43,13 +43,13 @@ export default function Race() {
 
         <div style={{ position: "relative", width: W, height: h + 34 }}>
           {/* track */}
-          <div style={{ position: "absolute", left: 0, top: 0, width: W, height: h, borderRadius: 14, background: "linear-gradient(90deg, #0a2f5c, var(--clay-2) 60%, #0a2f5c)" }} />
+          <div style={{ position: "absolute", left: 0, top: 0, width: W, height: h, borderRadius: 14, background: "linear-gradient(90deg, #d6ebfa, var(--clay-2) 60%, #d6ebfa)" }} />
           {lanes.map((_, k) => (
-            <div key={k} style={{ position: "absolute", left: 0, width: W, top: k * LANE, height: 2, background: "rgba(255,255,255,.4)", display: k ? "block" : "none" }} />
+            <div key={k} style={{ position: "absolute", left: 0, width: W, top: k * LANE, height: 2, background: "rgba(255,255,255,.9)", display: k ? "block" : "none" }} />
           ))}
           {/* reference lines */}
           {[
-            { v: 0, label: "BASELINE AVG", c: "rgba(255,255,255,.85)" },
+            { v: 0, label: "BASELINE AVG", c: "rgba(11,18,32,.7)" },
             { v: group.compEndMean, label: "ENDLINE AVG", c: "var(--volt)" },
           ].map((r) => (
             <div key={r.label} style={{ position: "absolute", left: X(r.v), top: -6, height: h + 12, borderLeft: `2px dashed ${r.c}` }}>
@@ -67,7 +67,7 @@ export default function Race() {
             return (
               <div key={`${a.bib}-${run}`}>
                 {/* ghost at baseline */}
-                <div style={{ position: "absolute", left: x0 - 9, top: y - 9, width: 18, height: 18, borderRadius: "50%", border: "2px dashed rgba(255,255,255,.7)" }} />
+                <div style={{ position: "absolute", left: x0 - 9, top: y - 9, width: 18, height: 18, borderRadius: "50%", border: "2px dashed rgba(11,18,32,.55)" }} />
                 {/* trail */}
                 <motion.div
                   initial={{ width: 0 }}
@@ -98,7 +98,7 @@ export default function Race() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 2 + k * 0.08 }}
-                  style={{ position: "absolute", top: y - 9, left: Math.max(x0, x1) > W - 110 ? Math.min(x0, x1) - 96 : Math.max(x0, x1) + 30, fontSize: 13, fontWeight: 700, color: up ? "var(--volt)" : "var(--coral)", background: "rgba(7,16,31,.82)", padding: "2px 7px", borderRadius: 6 }}
+                  style={{ position: "absolute", top: y - 9, left: Math.max(x0, x1) > W - 110 ? Math.min(x0, x1) - 96 : Math.max(x0, x1) + 30, fontSize: 13, fontWeight: 700, color: up ? "var(--volt)" : "var(--coral)", background: "rgba(255,255,255,.92)", padding: "2px 7px", borderRadius: 6 }}
                 >
                   {up ? "▲ +" : "▼ −"}{Math.abs(a.zGain).toFixed(2)}σ
                 </motion.div>
