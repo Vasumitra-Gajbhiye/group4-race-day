@@ -29,13 +29,13 @@ export default function Start() {
       {/* start lights */}
       <div style={{ display: "flex", gap: 18, marginTop: 8 }}>
         {[1, 2, 3, 4, 5].map((n) => (
-          <div key={n} style={{ width: 46, padding: 6, borderRadius: 12, background: "#050605", border: "1px solid var(--line-2)", display: "grid", gap: 6 }}>
+          <div key={n} style={{ width: 46, padding: 6, borderRadius: 12, background: "#040a14", border: "1px solid var(--line-2)", display: "grid", gap: 6 }}>
             {[0, 1].map((r) => (
               <motion.div
                 key={r}
                 animate={{
-                  background: go ? (r === 1 ? "#d4ff3a" : "#1b1d19") : lit >= n ? "#ff3b1f" : "#1b1d19",
-                  boxShadow: go ? (r === 1 ? "0 0 22px #d4ff3a" : "none") : lit >= n ? "0 0 22px #ff3b1f" : "none",
+                  background: go ? (r === 1 ? "#3de0ff" : "#13203a") : lit >= n ? "#ff3b1f" : "#13203a",
+                  boxShadow: go ? (r === 1 ? "0 0 22px #3de0ff" : "none") : lit >= n ? "0 0 22px #ff3b1f" : "none",
                 }}
                 transition={{ duration: 0.12 }}
                 style={{ width: 34, height: 34, borderRadius: "50%" }}
@@ -45,7 +45,7 @@ export default function Start() {
         ))}
         <motion.div
           className="mono"
-          animate={{ opacity: go ? 1 : 0.5, color: go ? "#d4ff3a" : "#7d8278" }}
+          animate={{ opacity: go ? 1 : 0.5, color: go ? "#3de0ff" : "#7d8278" }}
           style={{ alignSelf: "center", marginLeft: 18, fontSize: 15, letterSpacing: "0.14em" }}
         >
           {go ? "GO ▶ PRESS → TO START" : "LIGHTS…"}

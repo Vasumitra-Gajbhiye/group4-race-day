@@ -46,7 +46,7 @@ export default function Scoreboard() {
                     transition={{ delay: 0.7 + r * 0.12 + j * 0.04, type: "spring", stiffness: 400, damping: 15 }}
                     title={`${d > 0 ? "+" : ""}${d} ${t.unit}`}
                     style={{
-                      width: 22, height: 22, borderRadius: "50%", display: "grid", placeItems: "center", fontSize: 11, color: "#0c0d0b", fontWeight: 800,
+                      width: 22, height: 22, borderRadius: "50%", display: "grid", placeItems: "center", fontSize: 11, color: "#07101f", fontWeight: 800,
                       background: d > 0 ? "var(--volt)" : d < 0 ? "var(--coral)" : "var(--ink-3)",
                     }}
                   >

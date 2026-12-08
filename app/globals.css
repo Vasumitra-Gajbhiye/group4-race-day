@@ -5,17 +5,17 @@
 @import "katex/dist/katex.min.css";
 
 :root {
-  --bg: #0c0d0b;
-  --bg-2: #141612;
+  --bg: #07101f;
+  --bg-2: #0d1a30;
   --line: rgba(244, 244, 238, 0.1);
   --line-2: rgba(244, 244, 238, 0.22);
   --ink: #f4f4ee;
   --ink-2: #b9bdb2;
   --ink-3: #7d8278;
-  --volt: #d4ff3a;
-  --coral: #ff5a36;
-  --clay: #8f3a24;
-  --clay-2: #a8452b;
+  --volt: #3de0ff;
+  --coral: #ff3d8b;
+  --clay: #0b3b73;
+  --clay-2: #1257a3;
   --paper: #f2f0e8;
   --display: "Anton", "Impact", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
@@ -29,8 +29,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* ---------- stage: fixed 1600×900 canvas scaled to fit ---------- */
 .viewport { position: fixed; inset: 0; display: grid; place-items: center; background:
-  radial-gradient(1200px 700px at 70% -10%, rgba(212, 255, 58, 0.07), transparent 60%),
-  radial-gradient(900px 600px at -10% 110%, rgba(255, 90, 54, 0.06), transparent 60%), var(--bg); }
+  radial-gradient(1200px 700px at 70% -10%, rgba(61,224,255, 0.07), transparent 60%),
+  radial-gradient(900px 600px at -10% 110%, rgba(255,61,139, 0.06), transparent 60%), var(--bg); }
 .stage { position: absolute; left: 50%; top: 50%; width: 1600px; height: 900px; transform-origin: center; overflow: hidden; }
 .grain { pointer-events: none; position: absolute; inset: 0; opacity: 0.06; mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='0.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
@@ -53,7 +53,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .lap { display: flex; gap: 6px; align-items: center; }
 .lap button { width: 44px; height: 6px; border-radius: 3px; background: var(--line-2); transition: background 0.3s, width 0.3s; }
-.lap button.done { background: rgba(212, 255, 58, 0.45); }
+.lap button.done { background: rgba(61,224,255, 0.45); }
 .lap button.now { background: var(--volt); width: 72px; }
 .navbtn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-size: 16px; transition: all .2s; }
 .navbtn:hover { border-color: var(--volt); color: var(--volt); }

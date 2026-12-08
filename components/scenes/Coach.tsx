@@ -46,7 +46,7 @@ export default function Coach() {
             className="card"
             initial={{ opacity: 0, y: 60, rotate: k % 2 ? 3 : -3 }}
             animate={{ opacity: 1, y: 0, rotate: 0 }}
-            whileHover={{ y: -8, borderColor: "rgba(212,255,58,.6)" }}
+            whileHover={{ y: -8, borderColor: "rgba(61,224,255,.6)" }}
             transition={{ delay: 0.25 + k * 0.12, type: "spring", stiffness: 120, damping: 14 }}
             style={{ padding: 22, display: "flex", flexDirection: "column", gap: 14, minHeight: 450 }}
           >
@@ -55,7 +55,7 @@ export default function Coach() {
               <span className="pill mono" style={{ fontSize: 11, letterSpacing: ".1em", textTransform: "uppercase" }}>{c.tag}</span>
             </div>
             <div style={{ fontSize: 25, fontWeight: 700, lineHeight: 1.15 }}>{c.title}</div>
-            <div className="mono" style={{ fontSize: 12.5, lineHeight: 1.5, color: "var(--coral)", background: "rgba(255,90,54,.08)", borderRadius: 10, padding: "10px 12px" }}>
+            <div className="mono" style={{ fontSize: 12.5, lineHeight: 1.5, color: "var(--coral)", background: "rgba(255,61,139,.08)", borderRadius: 10, padding: "10px 12px" }}>
               EVIDENCE · {c.proof}
             </div>
             <div style={{ fontSize: 16.5, lineHeight: 1.5, color: "var(--ink-2)", marginTop: "auto" }}>

@@ -10,7 +10,7 @@ export default function Finish() {
   const bits = useMemo(
     () => Array.from({ length: 70 }, (_, k) => ({
       x: Math.random() * 1600, d: Math.random() * 1.2, r: Math.random() * 720 - 360, s: 6 + Math.random() * 10,
-      c: ["#d4ff3a", "#ff5a36", "#f2f0e8"][k % 3], dur: 2.4 + Math.random() * 2,
+      c: ["#3de0ff", "#ff3d8b", "#f2f0e8"][k % 3], dur: 2.4 + Math.random() * 2,
     })),
     []
   );
@@ -34,7 +34,7 @@ export default function Finish() {
         animate={{ scaleY: 1 }}
         transition={{ delay: 0.1, duration: 0.5 }}
         style={{ position: "absolute", right: 220, top: 84, bottom: 84, width: 72, transformOrigin: "top", borderRadius: 6,
-          backgroundImage: "conic-gradient(#f2f0e8 25%, #0c0d0b 0 50%, #f2f0e8 0 75%, #0c0d0b 0)", backgroundSize: "36px 36px", opacity: 0.9 }}
+          backgroundImage: "conic-gradient(#f2f0e8 25%, #07101f 0 50%, #f2f0e8 0 75%, #07101f 0)", backgroundSize: "36px 36px", opacity: 0.9 }}
       />
 
       <div className="kicker">09 · Finish</div>

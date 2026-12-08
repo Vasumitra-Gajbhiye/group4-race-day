@@ -43,7 +43,7 @@ export default function Race() {
 
         <div style={{ position: "relative", width: W, height: h + 34 }}>
           {/* track */}
-          <div style={{ position: "absolute", left: 0, top: 0, width: W, height: h, borderRadius: 14, background: "linear-gradient(90deg, #7a301d, var(--clay-2) 60%, #7a301d)" }} />
+          <div style={{ position: "absolute", left: 0, top: 0, width: W, height: h, borderRadius: 14, background: "linear-gradient(90deg, #0a2f5c, var(--clay-2) 60%, #0a2f5c)" }} />
           {lanes.map((_, k) => (
             <div key={k} style={{ position: "absolute", left: 0, width: W, top: k * LANE, height: 2, background: "rgba(255,255,255,.4)", display: k ? "block" : "none" }} />
           ))}
@@ -87,7 +87,7 @@ export default function Race() {
                   onMouseLeave={() => setHover(null)}
                   style={{
                     position: "absolute", top: y - 18, width: 44, height: 36, borderRadius: 8, cursor: "default", zIndex: 2,
-                    background: up ? "var(--volt)" : "var(--coral)", color: "#0c0d0b", border: "2px solid #0c0d0b",
+                    background: up ? "var(--volt)" : "var(--coral)", color: "#07101f", border: "2px solid #07101f",
                     display: "grid", placeItems: "center", fontFamily: "var(--display)", fontSize: 20,
                   }}
                 >
@@ -98,7 +98,7 @@ export default function Race() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 2 + k * 0.08 }}
-                  style={{ position: "absolute", top: y - 9, left: Math.max(x0, x1) > W - 110 ? Math.min(x0, x1) - 96 : Math.max(x0, x1) + 30, fontSize: 13, fontWeight: 700, color: up ? "var(--volt)" : "var(--coral)", background: "rgba(12,13,11,.82)", padding: "2px 7px", borderRadius: 6 }}
+                  style={{ position: "absolute", top: y - 9, left: Math.max(x0, x1) > W - 110 ? Math.min(x0, x1) - 96 : Math.max(x0, x1) + 30, fontSize: 13, fontWeight: 700, color: up ? "var(--volt)" : "var(--coral)", background: "rgba(7,16,31,.82)", padding: "2px 7px", borderRadius: 6 }}
                 >
                   {up ? "▲ +" : "▼ −"}{Math.abs(a.zGain).toFixed(2)}σ
                 </motion.div>

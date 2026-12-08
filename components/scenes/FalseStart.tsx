@@ -44,7 +44,7 @@ export default function FalseStart() {
                   style={{
                     position: "absolute", top: [0, 24, 48, 72, 96][rank[a.bib] % 5], width: 28, height: 24, marginLeft: -14, borderRadius: 6,
                     display: "grid", placeItems: "center", fontFamily: "var(--mono)", fontSize: 11, fontWeight: 700,
-                    background: a.sheetAvgPct > 250 ? "var(--coral)" : "var(--paper)", color: "#111", border: "2px solid #0c0d0b",
+                    background: a.sheetAvgPct > 250 ? "var(--coral)" : "var(--paper)", color: "#111", border: "2px solid #07101f",
                   }}
                 >
                   {a.bib}
@@ -59,7 +59,7 @@ export default function FalseStart() {
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12, marginTop: 14 }}>
             {worst.slice(0, 4).map((f, k) => (
               <Reveal key={`${f.bib}${f.key}`} delay={0.9 + k * 0.1}>
-                <div className="card" style={{ padding: "11px 16px", borderColor: "rgba(255,90,54,.35)" }}>
+                <div className="card" style={{ padding: "11px 16px", borderColor: "rgba(255,61,139,.35)" }}>
                   <div className="mono" style={{ fontSize: 12, color: "var(--coral)", letterSpacing: ".08em" }}>⚑ #{f.bib} · {testByKey[f.key].label.toUpperCase()}</div>
                   <div className="mono" style={{ fontSize: 22, fontWeight: 700, marginTop: 6 }}>
                     {f.base} → {f.end} <span className="muted" style={{ fontSize: 15 }}>= {f.pct}%</span>
@@ -72,7 +72,7 @@ export default function FalseStart() {
         </div>
 
         <Reveal delay={0.5}>
-          <div className="card" style={{ padding: 30, borderColor: "rgba(212,255,58,.35)", height: "100%" }}>
+          <div className="card" style={{ padding: 30, borderColor: "rgba(61,224,255,.35)", height: "100%" }}>
             <div className="mono volt" style={{ fontSize: 13, letterSpacing: ".12em" }}>OUR FIX · ONE COMMON UNIT</div>
             <div style={{ fontSize: 22, fontWeight: 600, marginTop: 14 }}>Score every result against the group&apos;s baseline</div>
             <div style={{ margin: "8px 0 2px" }} dangerouslySetInnerHTML={tex(String.raw`z = \frac{x - \mu_{\text{base}}}{\sigma_{\text{base}}}`)} />

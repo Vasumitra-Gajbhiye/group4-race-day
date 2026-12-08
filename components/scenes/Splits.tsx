@@ -43,7 +43,7 @@ export default function Splits() {
               key={key}
               onClick={() => setK(key)}
               className="pill"
-              style={{ fontFamily: "var(--mono)", fontSize: 13, background: key === k ? "var(--volt)" : "transparent", color: key === k ? "#0c0d0b" : "var(--ink-2)", borderColor: key === k ? "var(--volt)" : undefined, fontWeight: 700 }}
+              style={{ fontFamily: "var(--mono)", fontSize: 13, background: key === k ? "var(--volt)" : "transparent", color: key === k ? "#07101f" : "var(--ink-2)", borderColor: key === k ? "var(--volt)" : undefined, fontWeight: 700 }}
             >
               <span style={{ opacity: 0.6 }}>{n + 1}</span> {testByKey[key].label}
             </button>
@@ -81,7 +81,7 @@ export default function Splits() {
                       animate={{ left: Math.min(x0, x1), width: Math.abs(x1 - x0) }}
                       transition={{ delay: 0.15 + r * 0.04, duration: 0.7 }}
                       className={res.flag ? "hatch" : ""}
-                      style={{ position: "absolute", top: 22, height: 6, borderRadius: 3, background: res.flag ? undefined : c, backgroundColor: res.flag ? "rgba(255,90,54,.5)" : undefined, opacity: 0.8 }}
+                      style={{ position: "absolute", top: 22, height: 6, borderRadius: 3, background: res.flag ? undefined : c, backgroundColor: res.flag ? "rgba(255,61,139,.5)" : undefined, opacity: 0.8 }}
                     />
                     <div title={`baseline ${res.base}`} style={{ position: "absolute", left: x0 - 8, top: 17, width: 16, height: 16, borderRadius: "50%", background: "var(--bg)", border: "2px solid var(--paper)" }} />
                     <motion.div
@@ -89,7 +89,7 @@ export default function Splits() {
                       animate={{ left: x1 - 10 }}
                       transition={{ delay: 0.15 + r * 0.04, duration: 0.7 }}
                       title={`endline ${res.end}`}
-                      style={{ position: "absolute", top: 15, width: 20, height: 20, borderRadius: "50%", background: c, border: "2px solid #0c0d0b", outline: res.flag ? "2px dashed var(--coral)" : undefined, outlineOffset: 3 }}
+                      style={{ position: "absolute", top: 15, width: 20, height: 20, borderRadius: "50%", background: c, border: "2px solid #07101f", outline: res.flag ? "2px dashed var(--coral)" : undefined, outlineOffset: 3 }}
                     />
                     <span className="mono" style={{ position: "absolute", left: Math.max(x0, x1) + 18, top: 16, fontSize: 12, color: c, whiteSpace: "nowrap" }}>
                       {trim(res.base)} → {trim(res.end)}

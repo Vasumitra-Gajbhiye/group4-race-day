@@ -57,7 +57,7 @@ export default function Field() {
                           style={{
                             position: "absolute", left: 4, right: 4, borderRadius: dz >= 0 ? "4px 4px 0 0" : "0 0 4px 4px",
                             top: dz >= 0 ? undefined : 45, bottom: dz >= 0 ? 45 : undefined,
-                            backgroundColor: dz > 0 ? "#6f8f00" : dz < 0 ? "#d9401f" : "#999",
+                            backgroundColor: dz > 0 ? "#0a7fa8" : dz < 0 ? "#d61f6e" : "#999",
                           }}
                         />
                       </div>
@@ -69,7 +69,7 @@ export default function Field() {
                 </div>
               </div>
               {/* back */}
-              <div style={{ ...face, background: "#1b1e18", border: "1px solid var(--line-2)", transform: "rotateY(180deg)" }}>
+              <div style={{ ...face, background: "#13203a", border: "1px solid var(--line-2)", transform: "rotateY(180deg)" }}>
                 <div style={{ fontFamily: "var(--display)", fontSize: 30 }}>#{a.bib} <span className="muted" style={{ fontSize: 16 }}>raw results</span></div>
                 <div className="mono" style={{ fontSize: 12.5, marginTop: 10, display: "grid", gap: 7 }}>
                   {TEST_ORDER.map((t) => {

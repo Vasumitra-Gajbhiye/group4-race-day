@@ -8,7 +8,7 @@ function Lane({ mode }: { mode: "together" | "runaway" }) {
   const end = BASE.map((x, k) => (mode === "together" ? x + 0.12 : k >= 8 ? x + 0.17 : x + 0.015));
   const good = mode === "together";
   return (
-    <div style={{ position: "relative", height: 120, borderRadius: 14, background: "linear-gradient(180deg, var(--clay), #6f2d1c)", overflow: "hidden" }}>
+    <div style={{ position: "relative", height: 120, borderRadius: 14, background: "linear-gradient(180deg, var(--clay), #082849)", overflow: "hidden" }}>
       {[1, 2, 3].map((l) => (
         <div key={l} style={{ position: "absolute", left: 0, right: 0, top: l * 30, height: 2, background: "rgba(255,255,255,.35)" }} />
       ))}
@@ -26,7 +26,7 @@ function Lane({ mode }: { mode: "together" | "runaway" }) {
             marginLeft: -13,
             borderRadius: "50%",
             background: !good && k >= 8 ? "var(--coral)" : "var(--volt)",
-            border: "2px solid #0c0d0b",
+            border: "2px solid #07101f",
           }}
         />
       ))}

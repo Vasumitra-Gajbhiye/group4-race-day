@@ -40,7 +40,7 @@ export default function Spread() {
                 <motion.div
                   animate={{ left: X(stats[ri].m - stats[ri].s), width: X(stats[ri].m + stats[ri].s) - X(stats[ri].m - stats[ri].s) }}
                   transition={{ type: "spring", stiffness: 90, damping: 16 }}
-                  style={{ position: "absolute", top: 10, bottom: 10, borderRadius: 10, background: ri ? "rgba(212,255,58,.12)" : "rgba(242,240,232,.08)", borderLeft: `2px solid ${r.c}`, borderRight: `2px solid ${r.c}` }}
+                  style={{ position: "absolute", top: 10, bottom: 10, borderRadius: 10, background: ri ? "rgba(61,224,255,.12)" : "rgba(242,240,232,.08)", borderLeft: `2px solid ${r.c}`, borderRight: `2px solid ${r.c}` }}
                 />
                 <motion.div animate={{ left: X(stats[ri].m) }} style={{ position: "absolute", top: 0, bottom: 0, width: 2, background: r.c, opacity: 0.7 }} />
                 {athletes.map((a, k) => {
@@ -53,7 +53,7 @@ export default function Spread() {
                       transition={{ delay: gone ? 0 : 0.3 + ri * 0.5 + k * 0.03, type: "spring", stiffness: 80, damping: 13 }}
                       style={{
                         position: "absolute", top: 38 + ((k % 3) - 1) * 18, width: 34, height: 34, borderRadius: "50%", display: "grid", placeItems: "center",
-                        fontFamily: "var(--mono)", fontSize: 12, fontWeight: 700, color: "#0c0d0b", border: "2px solid #0c0d0b",
+                        fontFamily: "var(--mono)", fontSize: 12, fontWeight: 700, color: "#07101f", border: "2px solid #07101f",
                         background: a.bib === star ? "var(--coral)" : r.c,
                       }}
                     >
